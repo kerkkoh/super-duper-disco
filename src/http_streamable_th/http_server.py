@@ -26,7 +26,8 @@ RUN_TOOLS_ENDPOINT: str = f"{TOOLHOUSE_BASE_URL}/run_tools"
 # Create FastMCP with our custom server
 app = FastMCP(
     name="http-streamable-th",
-    port=os.environ.get("PORT", 8001),
+    port=os.environ.get("FASTMCP_PORT", 56802),
+    host=os.environ.get("FASTMCP_HOST", "127.0.0.1"),
     stateless_http=True,
 )
 

@@ -151,7 +151,7 @@ server = app._mcp_server
 
 
 # Health check endpoint
-@app.custom_route("/health", methods=["GET"])
+@app.custom_route("/mcp/health", methods=["GET"])
 async def handle_health_check(request: starlette.requests.Request):
     return Response(content="OK", status_code=200)
 

@@ -10,3 +10,6 @@ wheels/
 .venv
 uv.lock
 .DS_Store
+logs/mcp.**
+start-screen.sh
+nginx-logs.sh

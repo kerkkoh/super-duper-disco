@@ -13,3 +13,4 @@ uv.lock
 logs/mcp.**
 start-screen.sh
 nginx-logs.sh
+kill-server.sh
